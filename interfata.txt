@@ -1,0 +1,4 @@
+torch>=2.6,<3
+streamlit>=1.55,<2
+plotly>=6,<8
+sacrebleu>=2.5,<3
